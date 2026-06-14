@@ -1,0 +1,17 @@
+NI-DAQmx Driver Version: 20.0.0
+Timestamp: 2026-06-15T22:40:46.549038
+
+Device: PXI2Slot2
+  Product Type: PXIe-4309
+  Serial Number: 37190418
+  Product Category: SC_EXPRESS
+  AI Channels: 32
+
+Device: PXI2Slot3
+  Product Type: PXIe-6361
+  Serial Number: 37107498
+  Product Category: X_SERIES_DAQ
+  AI Channels: 16
+  AO Channels: 2
+  DI Lines: 24
+  DO Lines: 24
